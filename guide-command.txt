@@ -1,0 +1,20 @@
+Install Venv
+python -m venv venv
+
+Activate Venv
+venv\Scripts\activate.bat - Windows CMD
+.\venv\Scripts\Activate.ps1 - Windows Powershel
+
+Deactivate Venv
+deactivate
+
+Install pip requirements
+pip install -r requirements.txt
+
+Update pip requirements
+pip freeze > requirements.txt
+
+Flask Database Migration - This is only for ORM Databasing (You dont need it since we use RAW SQL for queries)
+flask --app run.py db init
+flask --app run.py db migrate -m "Create students table"
+flask --app run.py db upgrade

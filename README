@@ -1,0 +1,45 @@
+BEFORE YOU START RUN THIS PROJECT, FIRST INSTALL THE SETUP FOR THIS PROJECT
+
+1. Install PostGreSQL
+
+(If you alread installed it, you may skip this.)
+
+2. Open your PostGreSQL (pgAdmin4) and open the database connection - Also create the database for your project.
+
+3. create .env file inside project folder, open it, and follow these variables
+
+POSTGRE_USER=postgres - (This is your username of your postgre after installation - The username may vary depends on how you customize your Postgre installation)
+
+POSTGRE_PASS=POSTGRE2026 - (This is your postgreSQL Password)
+POSTGRE_HOST=localhost - (This is your postgreSQL localhost URL)
+POSTGRE_PORT=5432 - (This is your postgreSQL port)
+DB=user_db - (This is your name of your database) - Note that make sure you already created the database for your project before you typed this to your .env
+
+Example.
+
+In .env,
+
+POSTGRE_USER=postgres
+POSTGRE_PASS=POSTGRE2026
+POSTGRE_HOST=localhost
+POSTGRE_PORT=5432
+DB=user_db
+
+
+5. Go to CMD or VS code Terminal and Type this "python -m venv venv"
+
+6. Then type "venv\Scripts\activate.bat" to activate the Venv - Note that this is for Windows CMD
+If Windows PowerShell type - .\venv\Scripts\Activate.ps1
+
+7. Then install the package by typing and install "pip install"
+
+8. Then also install pip requirements by typing "pip install -r requirements.txt"
+
+-- There is guideline commands on the txt you may try to explore for managing these projects on command--
+
+9. Once the project is setup you may run the project by typing on CMD or VS Code "py run.py"
+
+
+
+
+
